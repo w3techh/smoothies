@@ -12,7 +12,7 @@ This project helps you:
 Use mpv to dump stream metadata into a text file:
 
 ## Some smooth jazz here
-mpv http://185.33.21.112:80/smoothjazz_128 > smooth_jazz_list.txt
+mpv http://185.33.21.112:80/smoothjazz_128 > file.txt
 
 Let it run as long as you want.
 Stop it with CTRL+C.
