@@ -1,4 +1,4 @@
-🚀 How It Works
+## 🚀 How It Works
 
 This project helps you:
 
@@ -7,11 +7,11 @@ This project helps you:
 - Remove noisy debug/log lines
 - Generate a clean playlist list
 
-📡 Capture a Stream Log
+## 📡 Capture a Stream Log
 
 Use mpv to dump stream metadata into a text file:
 
-# Some smooth jazz here
+## Some smooth jazz here
 mpv http://185.33.21.112:80/smoothjazz_128 > smooth_jazz_list.txt
 
 Let it run as long as you want.
